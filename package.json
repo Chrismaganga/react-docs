@@ -22,7 +22,7 @@
     "bcryptjs": "^3.0.2",
     "framer-motion": "^12.23.12",
     "jsonwebtoken": "^9.0.2",
-    "next": "15.5.2",
+    "next": "16.1.5",
     "next-auth": "^4.24.11",
     "prisma": "^6.15.0",
     "react": "19.1.0",
